@@ -1,4 +1,6 @@
 # CV_Latex
+[cv.pdf](https://github.com/user-attachments/files/26225584/cv.pdf)
+
 \documentclass[11pt,a4paper,sans]{article}
 
 % --- Paquetes ---
